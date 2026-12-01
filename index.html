@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kahoy at Kalikasan — Citizen Science Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- ========================================== -->
+    <!-- ✅ STEP 7: FIREBASE LINKS ADDED HERE -->
+    <!-- ========================================== -->
+    <script type="module" src="firebase-config.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/11.0.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore-compat.js"></script>
+    <!-- ========================================== -->
+    
+</head>
+<body>
+
+    <!-- 🔝 UPDATED NAVIGATION BAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">🌳 Kahoy at Kalikasan</a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#why-tree" class="nav-link">Why I Chose This Tree</a></li>
+                <li><a href="#science" class="nav-link">Science Behind the Tree</a></li>
+                <li><a href="#location" class="nav-link">Planting Location</a></li>
+                <li><a href="#monitoring" class="nav-link">Monitoring Log</a></li>
+                <li><a href="#advocacy" class="nav-link">Why It Matters</a></li>
+                <li><a href="#feature" class="nav-link">Free-Choice Feature</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger">☰</button>
+        </div>
+    </nav>
+
+    <!-- 🏠 SECTION 1: HOME -->
+    <section id="home" class="section home-section">
+        <div class="home-content">
+            <h1 class="main-title">Growing a Tree, Growing Our Future</h1>
+            <p class="subtitle">A Citizen Science Project by [Your Names] — Mindoro State University</p>
+            <div class="hero-image">
+                <img src="images/your-hero-photo.jpg" alt="Your tree at the planting site">
+            </div>
+            <p class="welcome-text">Welcome to <strong>Kahoy at Kalikasan</strong> — our citizen science web platform documenting our tree-planting journey. Here you'll find our personal story, the science behind our chosen tree, regular growth updates, and why reforestation matters for Mindoro and beyond.</p>
+            <a href="#why-tree" class="btn-primary">Start Exploring ↓</a>
+        </div>
+    </section>
+
+    <!-- 🌱 SECTION 2: WHY I CHOSE THIS TREE -->
+    <section id="why-tree" class="section">
+        <h2 class="section-title">🌱 Why I Chose This Tree</h2>
+        <div class="content-wrapper">
+            <div class="photo-box">
+                <img src="images/planting-site.jpg" alt="At the planting site">
+            </div>
+            <div class="text-content">
+                <h3>Personal Narrative — Partner 1</h3>
+                <p>[Write your 250+ word personal narrative here. Why did you choose this specific tree species? What does it mean to you personally? What is its cultural or local significance in Mindoro? How does this connect to Science, Technology, and Society?]</p>
+                
+                <h3>Personal Narrative — Partner 2</h3>
+                <p>[Partner 2 writes their own 250+ word narrative here. Each of you must have your own separate story.]</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🔬 SECTION 3: SCIENCE BEHIND THE TREE -->
+    <section id="science" class="section bg-light">
+        <h2 class="section-title">🔬 The Science Behind the Tree</h2>
+        <div class="content-wrapper wide">
+            <div class="info-card">
+                <h3>Species Profile</h3>
+                <ul>
+                    <li><strong>Scientific Name:</strong> [e.g., Vitex parviflora]</li>
+                    <li><strong>Common Name:</strong> [Molave]</li>
+                    <li><strong>Family:</strong> [Lamiaceae]</li>
+                    <li><strong>Conservation Status:</strong> [e.g., Vulnerable — DENR DAO 2017-11 / IUCN Red List]</li>
+                </ul>
+            </div>
+            
+            <div class="info-card">
+                <h3>Biology & Ecology</h3>
+                <p><strong>Growth & Characteristics:</strong> [Describe growth rate, mature height, root system, leaves, bark, flowering/fruiting, lifespan]</p>
+                <p><strong>Habitat Requirements:</strong> [Soil type, water needs, sunlight preference, native range]</p>
+            </div>
+            
+            <div class="info-card">
+                <h3>Environmental Benefits</h3>
+                <p>🌳 <strong>Carbon Sequestration:</strong> [Explain how much CO₂ it absorbs and its role in climate regulation]</p>
+                <p>💧 <strong>Watershed & Soil:</strong> [Erosion control, water cycle protection]</p>
+                <p>🐦 <strong>Biodiversity:</strong> [Wildlife habitat value]</p>
+            </div>
+
+            <div class="references">
+                <h4>📚 References (APA 7th Edition)</h4>
+                <ol>
+                    <li>[Source 1 — e.g., DENR. (2017). Administrative Order No. 2017-11: Updated List of Threatened Philippine Plants]</li>
+                    <li>[Source 2 — e.g., IUCN Red List entry]</li>
+                    <li>[Source 3 — Additional research or publication]</li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <!-- 📍 SECTION 4: PLANTING LOCATION -->
+    <section id="location" class="section">
+        <h2 class="section-title">📍 Planting Location</h2>
+        <div class="content-wrapper">
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=YOUR_GOOGLE_MAPS_EMBED_CODE_HERE" 
+                    width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+            <div class="text-content">
+                <h3>Location Details</h3>
+                <p><strong>📍 Area:</strong> Barangay [Name], Municipality, Province</p>
+                <p><strong>🌍 GPS Coordinates:</strong> 13.4127° N, 121.1807° E ← replace with yours</p>
+                <p><strong>🏡 Land Type:</strong> [Schoolyard / Community Forest / Backyard / etc.]</p>
+                <p><strong>🗺️ Nearby Landmarks:</strong> [School name, river, barangay hall, etc.]</p>
+                
+                <h4>Environmental Suitability</h4>
+                <p>[Explain why this spot is good for your tree — soil, sunlight, rainfall, vegetation, elevation]</p>
+                
+                <h4>Community Context</h4>
+                <p>[Who manages this land? Are there existing tree programs here?]</p>
+                
+                <div class="location-photos">
+                    <img src="images/site-photo-1.jpg" alt="Surroundings of planting site">
+                    <img src="images/site-photo-2.jpg" alt="Another view of planting site">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 📋 SECTION 5: MONITORING LOG -->
+    <section id="monitoring" class="section bg-light">
+        <h2 class="section-title">📋 Monitoring Log</h2>
+        <div class="log-container">
+            
+            <div class="log-entry">
+                <h3>📅 Entry 1 — Baseline (Week 3–4)</h3>
+                <div class="log-grid">
+                    <div class="log-data">
+                        <p><strong>Date Planted:</strong> [Date]</p>
+                        <p><strong>Initial Height:</strong> ____ cm</p>
+                        <p><strong>Trunk Diameter:</strong> ____ mm</p>
+                        <p><strong>Branches/Leaves:</strong> ____</p>
+                        <p><strong>Conditions:</strong> [Soil, weather on planting day]</p>
+                    </div>
+                    <div class="log-photo">
+                        <img src="images/baseline.jpg" alt="Baseline photo — Day 1">
+                    </div>
+                </div>
+                <!-- ✅ STEP 8: SAVE BUTTON FOR BASELINE -->
+                <button onclick="saveLog({
+                    type: 'baseline',
+                    date: '[Date]',
+                    height: '____ cm',
+                    diameter: '____ mm',
+                    branches: '____',
+                    conditions: '[Soil, weather on planting day]',
+                    notes: 'Baseline entry'
+                })" class="btn-primary">📤 Save Baseline to Database</button>
+            </div>
+
+            <div class="log-entry">
+                <h3>📅 Entry 2 — Mid-Semester (Week 10–11)</h3>
+                <div class="log-grid">
+                    <div class="log-data">
+                        <p><strong>Date:</strong> [Date]</p>
+                        <p><strong>Current Height:</strong> ____ cm</p>
+                        <p><strong>Growth Since Planting:</strong> ____ cm</p>
+                        <p><strong>Condition:</strong> Excellent / Good / Fair / Poor</p>
+                        <p><strong>Observations:</strong> [New leaves? Challenges? Watering/Pest control?]</p>
+                    </div>
+                    <div class="log-photo">
+                        <img src="images/midsem.jpg" alt="Mid-semester photo">
+                    </div>
+                </div>
+                <!-- ✅ STEP 8: SAVE BUTTON FOR MID-SEMESTER -->
+                <button onclick="saveLog({
+                    type: 'mid-semester',
+                    date: '[Date]',
+                    height: '____ cm',
+                    growth: '____ cm',
+                    condition: 'Excellent / Good / Fair / Poor',
+                    observations: '[New leaves? Challenges?]'
+                })" class="btn-primary">📤 Save Mid-Semester to Database</button>
+            </div>
+
+            <div class="log-entry">
+                <h3>📅 Entry 3 — Final (Week 15–16)</h3>
+                <div class="log-grid">
+                    <div class="log-data">
+                        <p><strong>Date:</strong> [Date]</p>
+                        <p><strong>Final Height:</strong> ____ cm</p>
+                        <p><strong>Total Growth:</strong> ____ cm</p>
+                        <p><strong>Overall Health:</strong> [Assessment]</p>
+                        <p><strong>Outlook:</strong> [Future prospects]</p>
+                    </div>
+                    <div class="log-photo">
+                        <img src="images/final.jpg" alt="Final photo">
+                    </div>
+                </div>
+                <!-- ✅ STEP 8: SAVE BUTTON FOR FINAL -->
+                <button onclick="saveLog({
+                    type: 'final',
+                    date: '[Date]',
+                    finalHeight: '____ cm',
+                    totalGrowth: '____ cm',
+                    health: '[Assessment]',
+                    outlook: '[Future prospects]'
+                })" class="btn-primary">📤 Save Final to Database</button>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- 📢 SECTION 6: WHY IT MATTERS -->
+    <section id="advocacy" class="section">
+        <h2 class="section-title">📢 Why It Matters</h2>
+        <div class="content-wrapper wide">
+            <div class="advocacy-block">
+                <h3>The Environmental Challenge</h3>
+                <p>[Use specific data! Example: "Oriental Mindoro lost XX% of its forest cover between 1990 and 2020, contributing to increased flooding and soil erosion in Calapan City." Cite DENR, NAMRIA, or PAGASA data.]</p>
+            </div>
+
+            <div class="sdg-container">
+                <h3>🌍 UN Sustainable Development Goals</h3>
+                <div class="sdg-grid">
+                    <div class="sdg-card">
+                        <h4>SDG 13 — Climate Action</h4>
+                        <p>[Explain how your tree directly contributes to climate change mitigation through carbon absorption]</p>
+                    </div>
+                    <div class="sdg-card">
+                        <h4>SDG 15 — Life on Land</h4>
+                        <p>[Explain how your tree supports biodiversity, prevents land degradation, and protects native species]</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="advocacy-block">
+                <h3>Call to Action</h3>
+                <p class="cta-text">🌿 <strong>Your Challenge:</strong> "Plant one native tree in your barangay before the end of the year — it doesn't have to be a big project, just one tree that will grow for decades to come."</p>
+                
+                <h4>Our Personal Commitments</h4>
+                <p><em>Partner 1:</em> [Write your 3+ sentence commitment — what will YOU do beyond this class?]</p>
+                <p><em>Partner 2:</em> [Write your 3+ sentence commitment — what will YOU do beyond this class?]</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ⚡ SECTION 7: FREE-CHOICE FEATURE -->
+    <section id="feature" class="section bg-light">
+        <h2 class="section-title">⚡ Free-Choice Feature</h2>
+        <div class="content-wrapper">
+            <div class="feature-box">
+                <h3>🌳 [Name Your Feature — e.g., Growth Progress Chart]</h3>
+                <p class="feature-about"><em>About this feature:</em> [Briefly explain what your feature does and why you chose it. Who contributed what — Partner 1 handled X, Partner 2 handled Y.]</p>
+                
+                <!-- ✨ YOUR FEATURE GOES HERE -->
+                <div class="feature-content">
+                    <p>Replace this area with your creative feature! Ideas:</p>
+                    <ul>
+                        <li>📊 A chart showing your tree's growth over time</li>
+                        <li>🖼️ A photo gallery/slideshow of your journey</li>
+                        <li>📝 A short blog post or journal entries</li>
+                        <li>🌐 A species distribution map for Mindoro</li>
+                        <li>💬 A visitor pledge form</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🦶 FOOTER -->
+    <footer class="site-footer">
+        <p><strong>Kahoy at Kalikasan</strong> — Citizen Science Web Platform | SOC SCI 113 — Science, Technology, and Society</p>
+        <p>Mindoro State University | College of Computer Studies | [Your Names]</p>
+        <p>&copy; 2026 — Presented with care for our environment</p>
+    </footer>
+
+    <!-- ========================================== -->
+    <!-- ✅ FIREBASE FUNCTIONS — ADDED BEFORE YOUR SCRIPT -->
+    <!-- ========================================== -->
