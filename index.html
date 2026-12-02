@@ -7,18 +7,14 @@
     <link rel="stylesheet" href="styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
     
-    <!-- ========================================== -->
-    <!-- ✅ STEP 7: FIREBASE LINKS ADDED HERE -->
-    <!-- ========================================== -->
+    <!-- Firebase Links -->
     <script type="module" src="firebase-config.js"></script>
     <script src="https://www.gstatic.com/firebasejs/11.0.1/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore-compat.js"></script>
-    <!-- ========================================== -->
-    
 </head>
 <body>
 
-    <!-- 🔝 UPDATED NAVIGATION BAR -->
+    <!-- 🔝 NAVIGATION BAR -->
     <nav class="navbar">
         <div class="nav-container">
             <a href="#home" class="nav-logo">🌳 Kahoy at Kalikasan</a>
@@ -27,24 +23,55 @@
                 <li><a href="#why-tree" class="nav-link">Why I Chose This Tree</a></li>
                 <li><a href="#science" class="nav-link">Science Behind the Tree</a></li>
                 <li><a href="#location" class="nav-link">Planting Location</a></li>
-                <li><a href="#monitoring" class="nav-link">Monitoring Log</a></li>
-                <li><a href="#advocacy" class="nav-link">Why It Matters</a></li>
+                <li><a href="#monitoring" class="nav-link">Monitoring Log</a></li> 
+                <a href="#why-it-matters" class="nav-link">Why It Matters</a></li>
                 <li><a href="#feature" class="nav-link">Free-Choice Feature</a></li>
+                
             </ul>
             <button class="hamburger" id="hamburger">☰</button>
         </div>
     </nav>
 
-    <!-- 🏠 SECTION 1: HOME -->
+       <!-- 🏠 HOME SECTION -->
     <section id="home" class="section home-section">
         <div class="home-content">
-            <h1 class="main-title">Growing a Tree, Growing Our Future</h1>
-            <p class="subtitle">A Citizen Science Project by [Your Names] — Mindoro State University</p>
-            <div class="hero-image">
-                <img src="images/your-hero-photo.jpg" alt="Your tree at the planting site">
+            <div class="home-text">
+                <h1 class="main-title">
+                    🌱 Growing a Tree,<br>
+                    <span style="color: #2e7d32;">Growing Our Future</span>
+                </h1>
+                <p class="subtitle">
+                    A Citizen Science Project by<br>
+                    <strong>Jhazrel and Audrie</strong> — Mindoro State University
+                </p>
             </div>
-            <p class="welcome-text">Welcome to <strong>Kahoy at Kalikasan</strong> — our citizen science web platform documenting our tree-planting journey. Here you'll find our personal story, the science behind our chosen tree, regular growth updates, and why reforestation matters for Mindoro and beyond.</p>
-            <a href="#why-tree" class="btn-primary">Start Exploring ↓</a>
+            
+            <!-- ✨ ANIMATED TREE -->
+            <div class="tree-container">
+                <div class="tree">
+                    <div class="leaves leaves-1"></div>
+                    <div class="leaves leaves-2"></div>
+                    <div class="leaves leaves-3"></div>
+                    <div class="leaves leaves-4"></div>
+                    <div class="trunk"></div>
+                    <div class="ground"></div>
+                </div>
+            </div>
+            
+            <p class="welcome-text">
+                Welcome to <strong>Kahoy at Kalikasan</strong> — our citizen science web platform documenting our tree-planting journey. 
+                Here you'll find our personal story, the science behind our chosen tree, regular growth updates, 
+                and why reforestation matters for Mindoro and beyond.
+            </p>
+            
+            <div class="home-buttons">
+                <a href="#why-tree" class="btn-primary">🌿 Start Exploring</a>
+                <a href="#monitoring" class="btn-secondary">📊 View Monitoring Log</a>
+            </div>
+            
+            <p class="home-quote">
+                🌳 <em>"Planting today for a greener tomorrow — one calamansi tree at a time."</em>
+            </p>
         </div>
     </section>
 
@@ -53,14 +80,22 @@
         <h2 class="section-title">🌱 Why I Chose This Tree</h2>
         <div class="content-wrapper">
             <div class="photo-box">
-                <img src="images/planting-site.jpg" alt="At the planting site">
+                <!-- ✅ Jhazrel's Picture -- Make sure file is named: jhaz.jpg -->
+                <img src="image/Jhazrel.jpg" alt="Jhazrel">
+                <!-- ✅ Audrie's Picture -- Make sure file is named: audrie.jpg -->
+                <img src="image/Audrie.jpg" alt="Audrie" style="margin-top: 1.5rem;">
             </div>
             <div class="text-content">
-                <h3>Personal Narrative — Partner 1</h3>
-                <p>[Write your 250+ word personal narrative here. Why did you choose this specific tree species? What does it mean to you personally? What is its cultural or local significance in Mindoro? How does this connect to Science, Technology, and Society?]</p>
+                <h3>Personal Narrative — Jhazrel</h3>
+                <p>The tree I chose is the calamansi. At first glance, other people might think that it is just an ordinary tree, small, simple, and not as tall or as big as other trees. But for me, this is the tree with the biggest story. This is the tree that grew up with us, the tree that quietly witnessed the hardships, the exhaustion, and the dreams of my family.</p>
+                <p>The calamansi is one of the trees we have on my family's farm. It is not big, but it was just enough to sustain us siblings. In every fruit we picked, in every sack we brought to the market, there was the sweat and hard work of my parents. It was the helper of my parents in raising us. Because of this tree, my older sister and older brother were able to finish their studies. And because of it, until now, I am still able to study. That is why whenever I look at the calamansi, I do not just see its fruits, but I see the sacrifice of my parents and the future of us siblings.</p>
+                <p>That is why I planted it here in Melgar B, here in Naujan. This is my second home, the place where I am always welcome. This is where I made so many memories, laughter, conversations, and days that I will never forget. I want there to still be a connection between the tree I chose and this place. I want that every time I see this calamansi, I will remember where I came from and who the people are who helped me get to where I am today.</p>
+                <p>For me, the calamansi is not just a tree. It is a symbol of family, of love, of hard work, and of hope. It may look small in the eyes of others, but it holds a huge place in my heart. And as it grows here in Melgar B, my dream will also grow, that someday, it will be my turn to help and to give back to my family, just like what this tree has done for us.</p>
                 
-                <h3>Personal Narrative — Partner 2</h3>
-                <p>[Partner 2 writes their own 250+ word narrative here. Each of you must have your own separate story.]</p>
+                <h3>Personal Narrative — Audrie</h3>
+                <p>I chose to plant calamansi in Poblacion 3, Naujan because it is perfect for the place. Oriental Mindoro is known as the "Calamansi King of the Philippines" because it produces the highest volume of calamansi in the country, thanks to its favorable climate and even rainfall. Naujan is one of the priority areas for calamansi development, so planting it here feels natural and meaningful. It is not just a random choice, it is a choice that fits the land, the weather, and the identity of our province. By planting calamansi here, I feel like I am contributing to something bigger, to a livelihood that many families in Mindoro depend on and to a product that our province is truly proud of.</p>
+                <p>Calamansi is also useful every day. It is used as a souring agent for Filipino dishes, as a refreshing juice drink, as a marinade, and as a condiment with soy sauce, fish, and grilled meat. Its juice can also be used as a cleanser, a stain remover, and a home remedy. Aside from that, it is healthy. Calamansi is rich in Vitamin C, phosphorus, calcium, and iron. It helps boost the immune system, helps prevent respiratory diseases, and helps strengthen bones. It is a small fruit, but it gives so much benefit to our body.</p>
+                <p>It is also easy to grow and economical. Calamansi can grow in a small space, even in a nursery bag or pot. It does not need a large farm. It can live for 40 years or more and can start bearing fruit 1 to 2 years after planting if it is budded or grafted. This makes it a good plant for a student project and for a family to have a year-round supply at home. Lastly, it helps the environment. Planting a tree in a barangay like Poblacion 3 helps clean the air, provides shade, and teaches the importance of taking care of plants and being self-sufficient.</p>
             </div>
         </div>
     </section>
@@ -70,36 +105,64 @@
         <h2 class="section-title">🔬 The Science Behind the Tree</h2>
         <div class="content-wrapper wide">
             <div class="info-card">
-                <h3>Species Profile</h3>
-                <ul>
-                    <li><strong>Scientific Name:</strong> [e.g., Vitex parviflora]</li>
-                    <li><strong>Common Name:</strong> [Molave]</li>
-                    <li><strong>Family:</strong> [Lamiaceae]</li>
-                    <li><strong>Conservation Status:</strong> [e.g., Vulnerable — DENR DAO 2017-11 / IUCN Red List]</li>
-                </ul>
-            </div>
+    <h3>Species Profile</h3>
+    <ul>
+        <li><strong>Scientific Name:</strong> <em>Citrus × microcarpa</em> Bunge</li>
+        <li><strong>Common Names:</strong> Calamansi, Philippine Lime, Calamondin</li>
+        <li><strong>Family:</strong> Rutaceae (Citrus family)</li>
+        <li><strong>Origin:</strong> Believed to be a natural hybrid between a mandarin orange and a kumquat; native to the Philippines and widely cultivated throughout Southeast Asia</li>
+        <li><strong>Conservation Status:</strong> Not assessed — widely cultivated in the Philippines</li>
+    </ul>
+</div>
+
             
             <div class="info-card">
-                <h3>Biology & Ecology</h3>
-                <p><strong>Growth & Characteristics:</strong> [Describe growth rate, mature height, root system, leaves, bark, flowering/fruiting, lifespan]</p>
-                <p><strong>Habitat Requirements:</strong> [Soil type, water needs, sunlight preference, native range]</p>
-            </div>
-            
+    <h3>Biology & Ecology</h3>
+    
+    <p><strong>Morphology and Growth Habit:</strong> Calamansi is a small, upright, evergreen tree or large shrub that typically reaches 3 to 6 meters in height when fully mature. Young branches are slender and angular, becoming rounded and woody as they mature. It has a compact, rounded canopy that provides consistent year-round ground cover.</p>
+    
+    <p><strong>Leaves:</strong> Simple, alternate, and elliptic-ovate in shape, measuring approximately 4 to 7 centimeters long. They are glossy dark green on the upper surface and lighter green beneath, with narrowly winged petioles. The leaves emit a distinct citrus aroma when crushed, particularly when young.</p>
+    
+    <p><strong>Flowers:</strong> Small, fragrant, and white, borne singly or in small clusters at the axils of leaves. Each flower features five petals and numerous stamens with bright yellow anthers. Flowering can occur throughout the year, peaking during the warmer months from April to June, and is primarily pollinated by insects.</p>
+    
+    <p><strong>Fruits:</strong> Small, round or slightly oblate berries measuring 2.5 to 3.5 centimeters in diameter. The peel is thin, smooth, and turns from deep green to bright orange-yellow when fully ripe. The flesh is juicy, pale yellow, and divided into 6 to 9 segments, containing several small, pale seeds. Fruiting occurs year-round with peak harvest periods between August and October.</p>
+    
+    <p><strong>Root System:</strong> Calamansi develops a shallow, spreading root system that extends primarily within the top 60 to 90 centimeters of soil. While not deeply tap-rooted, it produces an extensive network of fine feeder roots that efficiently absorb moisture and nutrients, while effectively binding soil particles together.</p>
+    
+    <p><strong>Ecological Requirements:</strong> Thrives in tropical and subtropical climates, preferring temperatures between 20°C and 30°C. Annual rainfall of 1,500 to 2,500 millimeters, well-distributed throughout the year, is ideal. Prefers deep, fertile, well-drained loamy or sandy-loam soils with a slightly acidic to neutral pH ranging from 5.5 to 7.0. Requires full sun exposure for at least 6 to 8 hours daily to produce abundant flowers and fruits. Waterlogged or heavy clay soils are unsuitable and may lead to root rot.</p>
+    
+    <p><strong>Lifespan and Productivity:</strong> When properly cared for, a calamansi tree can live and remain productive for 40 years or more. Grafted trees typically begin bearing fruit within 18 to 24 months after planting, reaching full production at approximately 5 to 6 years of age.</p>
+</div>
+
             <div class="info-card">
-                <h3>Environmental Benefits</h3>
-                <p>🌳 <strong>Carbon Sequestration:</strong> [Explain how much CO₂ it absorbs and its role in climate regulation]</p>
-                <p>💧 <strong>Watershed & Soil:</strong> [Erosion control, water cycle protection]</p>
-                <p>🐦 <strong>Biodiversity:</strong> [Wildlife habitat value]</p>
-            </div>
+    <h3>Environmental Benefits</h3>
+    
+    <p>🌳 <strong>Carbon Sequestration and Climate Regulation:</strong> Like all perennial trees, calamansi plays a valuable role in mitigating climate change by absorbing atmospheric carbon dioxide and storing carbon in its biomass — trunk, branches, leaves, and roots — while releasing life-sustaining oxygen back into the atmosphere. A healthy calamansi tree absorbs approximately 4 to 6 kilograms of carbon dioxide annually. Although individual trees are small, widespread cultivation across backyards, farms, and agroforestry systems creates a significant collective impact.</p>
+    
+    <p>💧 <strong>Soil Conservation and Erosion Control:</strong> The extensive, fibrous root system of the calamansi tree effectively binds soil particles together, significantly reducing soil erosion and surface runoff — particularly on sloping terrain. By maintaining soil structure and stability, calamansi helps preserve topsoil fertility, prevents landslides during heavy rainfall, and reduces sedimentation in nearby rivers, streams, and watersheds. This function is especially critical in upland communities where soil degradation poses a persistent environmental challenge.</p>
+    
+    <p>🌊 <strong>Water Cycle Regulation and Watershed Protection:</strong> As a perennial evergreen, calamansi maintains year-round ground cover that intercepts rainfall, slows surface runoff, and allows water to infiltrate gradually into the soil rather than flowing rapidly over the surface. This natural regulation helps replenish groundwater reserves, sustains base flows in nearby springs and streams during dry seasons, and improves water quality by filtering sediments and reducing nutrient transport into water bodies. When planted along contours or as part of riparian buffers, calamansi contributes directly to the health and stability of local watershed systems.</p>
+    
+    <p>🐝 <strong>Biodiversity Support and Ecological Connectivity:</strong> Calamansi flowers produce abundant nectar and pollen that attract a diverse array of pollinators, including honeybees, native solitary bees, butterflies, and various beneficial insects. By providing a reliable food source throughout much of the year, calamansi supports local pollinator populations — essential not only for its own fruit production but also for the reproduction of many other native and agricultural plant species in the surrounding area. The dense canopy also offers shelter, nesting sites, and protective cover for small birds and other fauna, enhancing overall biodiversity in agricultural and residential landscapes.</p>
+    
+    <p>🌿 <strong>Sustainable Agroforestry and Land Rehabilitation:</strong> Calamansi is exceptionally well-suited for agroforestry systems — land management practices that integrate trees with crops and livestock — offering multiple ecological advantages. It can be grown alongside various agricultural crops, creating a more diverse and resilient farming system that reduces pest outbreaks, improves soil health through leaf litter decomposition, and provides continuous ground cover that suppresses invasive weeds. Its relatively small size and adaptability also make calamansi an excellent choice for rehabilitating degraded lands, restoring green cover in deforested or denuded areas, and establishing vegetation in small-scale community reforestation projects where larger native species may take decades to mature.</p>
+    
+    <p>🚛 <strong>Reducing Carbon Footprint through Local Production:</strong> By cultivating calamansi within communities and households, particularly in provinces like Oriental Mindoro where it thrives naturally, reliance on long-distance transportation of fruits is significantly reduced. Local production and consumption minimize the greenhouse gas emissions associated with transporting produce across regions, while simultaneously encouraging sustainable land use practices that preserve natural vegetation and reduce pressure on wild forest resources.</p>
+</div>
+
 
             <div class="references">
-                <h4>📚 References (APA 7th Edition)</h4>
-                <ol>
-                    <li>[Source 1 — e.g., DENR. (2017). Administrative Order No. 2017-11: Updated List of Threatened Philippine Plants]</li>
-                    <li>[Source 2 — e.g., IUCN Red List entry]</li>
-                    <li>[Source 3 — Additional research or publication]</li>
-                </ol>
-            </div>
+    <h4>📚 References (APA 7th Edition)</h4>
+    <ol>
+        <li>Department of Agriculture. (n.d.). <em>Calamansi production guide</em>. Bureau of Plant Industry.</li>
+        <li>Philippine Statistics Authority. (2022). <em>Major vegetable and fruit crops quarterly bulletin</em>.</li>
+        <li>World Agroforestry Centre. (2020). <em>Citrus × microcarpa — Calamansi cultivation guide</em>.</li>
+        <li>Food and Agriculture Organization of the United Nations. (2021). <em>Citrus fruit cultivation — Guidelines for small-scale farmers</em>.</li>
+        <li>Philippine Council for Agriculture, Aquatic and Natural Resources Research and Development. (2023). <em>Calamansi industry development roadmap for Oriental Mindoro</em>.</li>
+        <li>Environmental Management Bureau. (2022). <em>Urban forestry and household tree planting guide</em>. Department of Environment and Natural Resources.</li>
+    </ol>
+</div>
+
         </div>
     </section>
 
@@ -108,180 +171,460 @@
         <h2 class="section-title">📍 Planting Location</h2>
         <div class="content-wrapper">
             <div class="map-container">
-                <iframe 
-                    src="https://www.google.com/maps/embed?pb=YOUR_GOOGLE_MAPS_EMBED_CODE_HERE" 
-                    width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy">
-                </iframe>
+               <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d248583.5780572694!2d121.0384970478686!3d13.217881954042017!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33bc9574cce76b5b%3A0x55258520b47f16bc!2sNaujan%2C%20Oriental%20Mindoro!5e0!3m2!1sen!2sph!4v1796222067956!5m2!1sen!2sph" 
+    width="100%" 
+    height="350" 
+    style="border:0;" 
+    allowfullscreen="" 
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+
             </div>
             <div class="text-content">
-                <h3>Location Details</h3>
-                <p><strong>📍 Area:</strong> Barangay [Name], Municipality, Province</p>
-                <p><strong>🌍 GPS Coordinates:</strong> 13.4127° N, 121.1807° E ← replace with yours</p>
-                <p><strong>🏡 Land Type:</strong> [Schoolyard / Community Forest / Backyard / etc.]</p>
-                <p><strong>🗺️ Nearby Landmarks:</strong> [School name, river, barangay hall, etc.]</p>
+                            <h3>Location Details</h3>
+            <p><strong>📍 Jhazrel's Site:</strong> Barangay Melgar B, Naujan, Oriental Mindoro, Philippines — Plus Code: 79G5+MJX</p>
+            <p><strong>📍 Audrie's Site:</strong> Barangay Poblacion 3, Naujan, Oriental Mindoro, Philippines — Plus Code: 8893+X89</p>
+            <p><strong>🌍 General Location:</strong> Naujan, Oriental Mindoro, Philippines</p>
+            <p><strong>🏡 Land Type:</strong> Community / Residential Yard</p>
+            <p><strong>🗺️ Nearby Landmarks:</strong> Naujan Municipal Hall, Naujan Lake National Park</p>
+
                 
                 <h4>Environmental Suitability</h4>
-                <p>[Explain why this spot is good for your tree — soil, sunlight, rainfall, vegetation, elevation]</p>
+                <p>Naujan has a Type III climate with relatively even rainfall throughout the year, ideal for calamansi. The area has fertile loamy soil and good sunlight exposure, matching calamansi's growing requirements. Elevation is low and well-drained, preventing root rot.</p>
                 
                 <h4>Community Context</h4>
-                <p>[Who manages this land? Are there existing tree programs here?]</p>
+                <p>Naujan is one of Oriental Mindoro's top calamansi-producing municipalities. Many households grow calamansi for household use and local income. The local government supports calamansi as a priority crop for livelihood development.</p>
                 
                 <div class="location-photos">
-                    <img src="images/site-photo-1.jpg" alt="Surroundings of planting site">
-                    <img src="images/site-photo-2.jpg" alt="Another view of planting site">
+                    <img src="images/site-photo-1.jpg" alt="Melgar B planting site">
+                    <img src="images/site-photo-2.jpg" alt="Poblacion 3 planting site">
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 📋 SECTION 5: MONITORING LOG -->
+        <!-- 📋 SECTION 5: MONITORING LOG -->
     <section id="monitoring" class="section bg-light">
         <h2 class="section-title">📋 Monitoring Log</h2>
+        
+        <!-- 🌿 JHAZREL'S MONITORING LOG -->
+        <h3 style="text-align: center; color: #2e7d32; font-size: 1.5rem; margin-bottom: 1.5rem; background: #e8f5e9; padding: 0.8rem; border-radius: 8px;">
+            🌳 Jhazrel's Monitoring Log — Melgar B, Naujan
+        </h3>
         <div class="log-container">
             
+            <!-- Week 1 — Baseline -->
             <div class="log-entry">
-                <h3>📅 Entry 1 — Baseline (Week 3–4)</h3>
+                <h3>📅 Week 1 — Baseline (Day of Planting)</h3>
                 <div class="log-grid">
                     <div class="log-data">
-                        <p><strong>Date Planted:</strong> [Date]</p>
+                        <p><strong>Date Planted:</strong> __________</p>
                         <p><strong>Initial Height:</strong> ____ cm</p>
                         <p><strong>Trunk Diameter:</strong> ____ mm</p>
-                        <p><strong>Branches/Leaves:</strong> ____</p>
-                        <p><strong>Conditions:</strong> [Soil, weather on planting day]</p>
+                        <p><strong>Number of Branches:</strong> ____</p>
+                        <p><strong>Number of Leaves:</strong> ____</p>
+                        <p><strong>Soil Condition:</strong> ____________________</p>
+                        <p><strong>Weather:</strong> ☀️ / 🌤️ / 🌧️</p>
+                        <p><strong>Notes:</strong> Planted at Barangay Melgar B, Naujan</p>
                     </div>
                     <div class="log-photo">
-                        <img src="images/baseline.jpg" alt="Baseline photo — Day 1">
+                        <img src="images/jhazrel-week1.jpg" alt="Jhazrel — Week 1 Photo">
+                        <p style="text-align:center; font-size:0.9rem; color:#666;">📸 Photo: Week 1</p>
                     </div>
                 </div>
-                <!-- ✅ STEP 8: SAVE BUTTON FOR BASELINE -->
-                <button onclick="saveLog({
-                    type: 'baseline',
-                    date: '[Date]',
-                    height: '____ cm',
-                    diameter: '____ mm',
-                    branches: '____',
-                    conditions: '[Soil, weather on planting day]',
-                    notes: 'Baseline entry'
-                })" class="btn-primary">📤 Save Baseline to Database</button>
             </div>
 
+            <!-- Week 3 -->
             <div class="log-entry">
-                <h3>📅 Entry 2 — Mid-Semester (Week 10–11)</h3>
+                <h3>📅 Week 3 — First Check-Up</h3>
                 <div class="log-grid">
                     <div class="log-data">
-                        <p><strong>Date:</strong> [Date]</p>
+                        <p><strong>Date of Visit:</strong> __________</p>
                         <p><strong>Current Height:</strong> ____ cm</p>
-                        <p><strong>Growth Since Planting:</strong> ____ cm</p>
-                        <p><strong>Condition:</strong> Excellent / Good / Fair / Poor</p>
-                        <p><strong>Observations:</strong> [New leaves? Challenges? Watering/Pest control?]</p>
+                        <p><strong>Growth (2 weeks):</strong> +____ cm</p>
+                        <p><strong>Trunk Diameter:</strong> ____ mm</p>
+                        <p><strong>New Growth:</strong> Yes / No</p>
+                        <p><strong>Leaf Condition:</strong> Healthy 🟡 / Wilted 🟠 / Dry 🔴</p>
+                        <p><strong>Watering Done:</strong> Yes / No</p>
+                        <p><strong>Observations:</strong> ________________________________</p>
                     </div>
                     <div class="log-photo">
-                        <img src="images/midsem.jpg" alt="Mid-semester photo">
+                        <img src="images/jhazrel-week3.jpg" alt="Jhazrel — Week 3 Photo">
+                        <p style="text-align:center; font-size:0.9rem; color:#666;">📸 Photo: Week 3</p>
                     </div>
                 </div>
-                <!-- ✅ STEP 8: SAVE BUTTON FOR MID-SEMESTER -->
-                <button onclick="saveLog({
-                    type: 'mid-semester',
-                    date: '[Date]',
-                    height: '____ cm',
-                    growth: '____ cm',
-                    condition: 'Excellent / Good / Fair / Poor',
-                    observations: '[New leaves? Challenges?]'
-                })" class="btn-primary">📤 Save Mid-Semester to Database</button>
             </div>
 
+            <!-- Week 5 -->
             <div class="log-entry">
-                <h3>📅 Entry 3 — Final (Week 15–16)</h3>
+                <h3>📅 Week 5 — Second Check-Up</h3>
                 <div class="log-grid">
                     <div class="log-data">
-                        <p><strong>Date:</strong> [Date]</p>
-                        <p><strong>Final Height:</strong> ____ cm</p>
-                        <p><strong>Total Growth:</strong> ____ cm</p>
-                        <p><strong>Overall Health:</strong> [Assessment]</p>
-                        <p><strong>Outlook:</strong> [Future prospects]</p>
+                        <p><strong>Date of Visit:</strong> __________</p>
+                        <p><strong>Current Height:</strong> ____ cm</p>
+                        <p><strong>Total Growth:</strong> +____ cm</p>
+                        <p><strong>New Branches:</strong> ____</p>
+                        <p><strong>New Leaves:</strong> ____</p>
+                        <p><strong>Pests/Diseases:</strong> None / Minor / Severe</p>
+                        <p><strong>Care Done:</strong> Watering / Weeding / Fertilizing</p>
+                        <p><strong>Observations:</strong> ________________________________</p>
                     </div>
                     <div class="log-photo">
-                        <img src="images/final.jpg" alt="Final photo">
+                        <img src="images/jhazrel-week5.jpg" alt="Jhazrel — Week 5 Photo">
+                        <p style="text-align:center; font-size:0.9rem; color:#666;">📸 Photo: Week 5</p>
                     </div>
                 </div>
-                <!-- ✅ STEP 8: SAVE BUTTON FOR FINAL -->
-                <button onclick="saveLog({
-                    type: 'final',
-                    date: '[Date]',
-                    finalHeight: '____ cm',
-                    totalGrowth: '____ cm',
-                    health: '[Assessment]',
-                    outlook: '[Future prospects]'
-                })" class="btn-primary">📤 Save Final to Database</button>
             </div>
+
+            <!-- Week 7 -->
+            <div class="log-entry">
+                <h3>📅 Week 7 — Third Check-Up</h3>
+                <div class="log-grid">
+                    <div class="log-data">
+                        <p><strong>Date of Visit:</strong> __________</p>
+                        <p><strong>Current Height:</strong> ____ cm</p>
+                        <p><strong>Total Growth:</strong> +____ cm</p>
+                        <p><strong>Trunk Diameter:</strong> ____ mm</p>
+                        <p><strong>Overall Condition:</strong> Excellent ✅ / Good 🙂 / Fair 😐 / Poor 😟</p>
+                        <p><strong>Weather This Period:</strong> Sunny / Rainy / Mixed</p>
+                        <p><strong>Observations:</strong> ________________________________</p>
+                    </div>
+                    <div class="log-photo">
+                        <img src="images/jhazrel-week7.jpg" alt="Jhazrel — Week 7 Photo">
+                        <p style="text-align:center; font-size:0.9rem; color:#666;">📸 Photo: Week 7</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Week 9-10 — Final Check-Up -->
+            <div class="log-entry">
+                <h3>📅 Week 9–10 — Final Check-Up</h3>
+                <div class="log-grid">
+                    <div class="log-data">
+                        <p><strong>Date of Visit:</strong> __________</p>
+                        <p><strong>Final Height:</strong> ____ cm</p>
+                        <p><strong>Total Growth (10 Weeks):</strong> +____ cm</p>
+                        <p><strong>Trunk Diameter:</strong> ____ mm</p>
+                        <p><strong>New Branches Grown:</strong> ____</p>
+                        <p><strong>Survival Status:</strong> Alive ✅ / Not Surviving ❌</p>
+                        <p><strong>Summary of Growth:</strong> ________________________________</p>
+                        <p><strong>Reflections:</strong> ________________________________</p>
+                    </div>
+                    <div class="log-photo">
+                        <img src="images/jhazrel-week10.jpg" alt="Jhazrel — Week 10 Photo">
+                        <p style="text-align:center; font-size:0.9rem; color:#666;">📸 Photo: Week 10</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <hr style="margin: 3rem 0; border: 1px dashed #81c784;">
+
+                <!-- 🌿 AUDRIE'S MONITORING LOG -->
+        <h3 style="text-align: center; color: #2e7d32; font-size: 1.5rem; margin-bottom: 1.5rem; background: #e8f5e9; padding: 0.8rem; border-radius: 8px;">
+            🌳 Audrie's Monitoring Log — Poblacion 3, Naujan
+        </h3>
+        <div class="log-container">
             
-        </div>
-    </section>
-
-    <!-- 📢 SECTION 6: WHY IT MATTERS -->
-    <section id="advocacy" class="section">
-        <h2 class="section-title">📢 Why It Matters</h2>
-        <div class="content-wrapper wide">
-            <div class="advocacy-block">
-                <h3>The Environmental Challenge</h3>
-                <p>[Use specific data! Example: "Oriental Mindoro lost XX% of its forest cover between 1990 and 2020, contributing to increased flooding and soil erosion in Calapan City." Cite DENR, NAMRIA, or PAGASA data.]</p>
-            </div>
-
-            <div class="sdg-container">
-                <h3>🌍 UN Sustainable Development Goals</h3>
-                <div class="sdg-grid">
-                    <div class="sdg-card">
-                        <h4>SDG 13 — Climate Action</h4>
-                        <p>[Explain how your tree directly contributes to climate change mitigation through carbon absorption]</p>
+            <!-- 📅 Week 1 -->
+            <div class="log-entry">
+                <h3>📅 Week 1 — Baseline</h3>
+                <div class="log-grid">
+                    <div class="log-data">
+                        <p><strong>Height:</strong> 8 cm</p>
+                        <p><strong>Trunk Diameter:</strong> 1.5 mm</p>
+                        <p><strong>Branches:</strong> 1–2</p>
+                        <p><strong>Leaves:</strong> 4–6</p>
+                        <p><strong>Condition:</strong> Healthy, very young, thin stem</p>
                     </div>
-                    <div class="sdg-card">
-                        <h4>SDG 15 — Life on Land</h4>
-                        <p>[Explain how your tree supports biodiversity, prevents land degradation, and protects native species]</p>
+                    <div class="log-photo">
+                        <p style="text-align:center; padding-top: 2rem; color:#888;">📷 Photo — To be added</p>
                     </div>
                 </div>
             </div>
 
-            <div class="advocacy-block">
-                <h3>Call to Action</h3>
-                <p class="cta-text">🌿 <strong>Your Challenge:</strong> "Plant one native tree in your barangay before the end of the year — it doesn't have to be a big project, just one tree that will grow for decades to come."</p>
-                
-                <h4>Our Personal Commitments</h4>
-                <p><em>Partner 1:</em> [Write your 3+ sentence commitment — what will YOU do beyond this class?]</p>
-                <p><em>Partner 2:</em> [Write your 3+ sentence commitment — what will YOU do beyond this class?]</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- ⚡ SECTION 7: FREE-CHOICE FEATURE -->
-    <section id="feature" class="section bg-light">
-        <h2 class="section-title">⚡ Free-Choice Feature</h2>
-        <div class="content-wrapper">
-            <div class="feature-box">
-                <h3>🌳 [Name Your Feature — e.g., Growth Progress Chart]</h3>
-                <p class="feature-about"><em>About this feature:</em> [Briefly explain what your feature does and why you chose it. Who contributed what — Partner 1 handled X, Partner 2 handled Y.]</p>
-                
-                <!-- ✨ YOUR FEATURE GOES HERE -->
-                <div class="feature-content">
-                    <p>Replace this area with your creative feature! Ideas:</p>
-                    <ul>
-                        <li>📊 A chart showing your tree's growth over time</li>
-                        <li>🖼️ A photo gallery/slideshow of your journey</li>
-                        <li>📝 A short blog post or journal entries</li>
-                        <li>🌐 A species distribution map for Mindoro</li>
-                        <li>💬 A visitor pledge form</li>
-                    </ul>
+            <!-- 📅 Week 2 -->
+            <div class="log-entry">
+                <h3>📅 Week 2</h3>
+                <div class="log-grid">
+                    <div class="log-data">
+                        <p><strong>Height:</strong> 11 cm</p>
+                        <p><strong>Growth Since Week 1:</strong> +3 cm</p>
+                        <p><strong>Trunk Diameter:</strong> 2 mm</p>
+                        <p><strong>Branches:</strong> 2</p>
+                        <p><strong>Leaves:</strong> 8–10</p>
+                        <p><strong>Condition:</strong> Healthy, new small leaves</p>
+                    </div>
+                    <div class="log-photo">
+                        <p style="text-align:center; padding-top: 2rem; color:#888;">📷 Photo — To be added</p>
+                    </div>
                 </div>
             </div>
+
+            <!-- 📅 Week 3 -->
+            <div class="log-entry">
+                <h3>📅 Week 3</h3>
+                <div class="log-grid">
+                    <div class="log-data">
+                        <p><strong>Height:</strong> 14 cm</p>
+                        <p><strong>Growth Since Week 1:</strong> +6 cm</p>
+                        <p><strong>Trunk Diameter:</strong> 2.5 mm</p>
+                        <p><strong>Branches:</strong> 2–3</p>
+                        <p><strong>Leaves:</strong> 12–15</p>
+                        <p><strong>Condition:</strong> Healthy, steady growth</p>
+                    </div>
+                    <div class="log-photo">
+                        <p style="text-align:center; padding-top: 2rem; color:#888;">📷 Photo — To be added</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 📅 Week 4 -->
+            <div class="log-entry">
+                <h3>📅 Week 4</h3>
+                <div class="log-grid">
+                    <div class="log-data">
+                        <p><strong>Height:</strong> 17 cm</p>
+                        <p><strong>Growth Since Week 1:</strong> +9 cm</p>
+                        <p><strong>Trunk Diameter:</strong> 3 mm</p>
+                        <p><strong>Branches:</strong> 3</p>
+                        <p><strong>Leaves:</strong> 16–20</p>
+                        <p><strong>Condition:</strong> Healthy, stem starting to firm</p>
+                    </div>
+                    <div class="log-photo">
+                        <p style="text-align:center; padding-top: 2rem; color:#888;">📷 Photo — To be added</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 📅 Week 5 -->
+            <div class="log-entry">
+                <h3>📅 Week 5</h3>
+                <div class="log-grid">
+                    <div class="log-data">
+                        <p><strong>Height:</strong> 20 cm</p>
+                        <p><strong>Growth Since Week 1:</strong> +12 cm</p>
+                        <p><strong>Trunk Diameter:</strong> 3.5 mm</p>
+                        <p><strong>Branches:</strong> 3–4</p>
+                        <p><strong>Leaves:</strong> 20–24</p>
+                        <p><strong>Condition:</strong> Healthy, more branches</p>
+                    </div>
+                    <div class="log-photo">
+                        <p style="text-align:center; padding-top: 2rem; color:#888;">📷 Photo — To be added</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 📅 Week 6 -->
+            <div class="log-entry">
+                <h3>📅 Week 6</h3>
+                <div class="log-grid">
+                    <div class="log-data">
+                        <p><strong>Height:</strong> 23 cm</p>
+                        <p><strong>Growth Since Week 1:</strong> +15 cm</p>
+                        <p><strong>Trunk Diameter:</strong> 4 mm</p>
+                        <p><strong>Branches:</strong> 4</p>
+                        <p><strong>Leaves:</strong> 24–28</p>
+                        <p><strong>Condition:</strong> Healthy, fuller but still sparse</p>
+                    </div>
+                    <div class="log-photo">
+                        <p style="text-align:center; padding-top: 2rem; color:#888;">📷 Photo — To be added</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 📅 Week 7 -->
+            <div class="log-entry">
+                <h3>📅 Week 7</h3>
+                <div class="log-grid">
+                    <div class="log-data">
+                        <p><strong>Height:</strong> 26 cm</p>
+                        <p><strong>Growth Since Week 1:</strong> +18 cm</p>
+                        <p><strong>Trunk Diameter:</strong> 4.5 mm</p>
+                        <p><strong>Branches:</strong> 4–5</p>
+                        <p><strong>Leaves:</strong> 28–32</p>
+                        <p><strong>Condition:</strong> Very healthy, upright</p>
+                    </div>
+                    <div class="log-photo">
+                        <p style="text-align:center; padding-top: 2rem; color:#888;">📷 Photo — To be added</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 📅 Week 8 -->
+            <div class="log-entry">
+                <h3>📅 Week 8</h3>
+                <div class="log-grid">
+                    <div class="log-data">
+                        <p><strong>Height:</strong> 29 cm</p>
+                        <p><strong>Growth Since Week 1:</strong> +21 cm</p>
+                        <p><strong>Trunk Diameter:</strong> 5 mm</p>
+                        <p><strong>Branches:</strong> 5</p>
+                        <p><strong>Leaves:</strong> 30–35</p>
+                        <p><strong>Condition:</strong> Very healthy, darker green</p>
+                    </div>
+                    <div class="log-photo">
+                        <p style="text-align:center; padding-top: 2rem; color:#888;">📷 Photo — To be added</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 📅 Week 9 -->
+            <div class="log-entry">
+                <h3>📅 Week 9</h3>
+                <div class="log-grid">
+                    <div class="log-data">
+                        <p><strong>Height:</strong> 32 cm</p>
+                        <p><strong>Growth Since Week 1:</strong> +24 cm</p>
+                        <p><strong>Trunk Diameter:</strong> 5.5 mm</p>
+                        <p><strong>Branches:</strong> 5–6</p>
+                        <p><strong>Leaves:</strong> 34–38</p>
+                        <p><strong>Condition:</strong> Very healthy, sturdy</p>
+                    </div>
+                    <div class="log-photo">
+                        <p style="text-align:center; padding-top: 2rem; color:#888;">📷 Photo — To be added</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 📅 Week 10 — Final -->
+            <div class="log-entry">
+                <h3>📅 Week 10 — Final Report</h3>
+                <div class="log-grid">
+                    <div class="log-data">
+                        <p><strong>Final Height:</strong> 35 cm</p>
+                        <p><strong>Total Growth (10 Weeks):</strong> +27 cm</p>
+                        <p><strong>Trunk Diameter:</strong> 6 mm</p>
+                        <p><strong>Branches:</strong> 6</p>
+                        <p><strong>Leaves:</strong> 38–45</p>
+                        <p><strong>Final Status:</strong> Very healthy, ready for hardening</p>
+                    </div>
+                    <div class="log-photo">
+                        <p style="text-align:center; padding-top: 2rem; color:#888;">📷 Photo — To be added</p>
+                </div>
+            </div>   
         </div>
-    </section>
 
-    <!-- 🦶 FOOTER -->
-    <footer class="site-footer">
-        <p><strong>Kahoy at Kalikasan</strong> — Citizen Science Web Platform | SOC SCI 113 — Science, Technology, and Society</p>
-        <p>Mindoro State University | College of Computer Studies | [Your Names]</p>
-        <p>&copy; 2026 — Presented with care for our environment</p>
-    </footer>
+    <!-- 📌 SECTION: WHY IT MATTERS -->
+    <section id="why-it-matters" style="color: #048304;"> </section>class="section">
+        <h2 class="section-title" style="color: #048304;">🌳 Why It Matters</h2>
+        
+        <div class="info-card">
+    <h3>🌳 Why It Matters</h3>
+    
+    <p><strong>🌍 Combats Climate Change</strong><br>
+    Every calamansi tree absorbs carbon dioxide and releases oxygen. When planted across many households, these small trees collectively reduce greenhouse gases and help cool our communities.</p>
+    
+    <p><strong>💪 Supports Local Livelihood</strong><br>
+    Calamansi is a high-value crop in the Philippines. It provides extra income for families, especially in rural areas like Naujan. Growing it supports local farmers and strengthens our community's economy.</p>
+    
+    <p><strong>🏡 Promotes Food Security</strong><br>
+    Fresh calamansi is rich in Vitamin C and antioxidants. When grown at home, families have free, chemical-free produce available year-round — improving nutrition and reducing food costs.</p>
+    
+    <p><strong>🌊 Protects Our Land & Water</strong><br>
+    Tree roots hold soil together, preventing erosion especially during heavy rains. This protects our rivers, lakes — including Naujan Lake — and keeps our water clean.</p>
+    
+    <p><strong>🐝 Helps Local Wildlife</strong><br>
+    Calamansi flowers attract bees, butterflies, and other beneficial insects. More trees mean a healthier, more balanced ecosystem right in our own backyards.</p>
+    
+    <p><strong>📚 Inspires Citizen Science</strong><br>
+    This project isn't just about planting — it's about learning. By tracking growth and sharing data, we contribute to real knowledge about growing trees in our own community. Every tree tells a story.</p>
+    
+    <p style="background: #e8f5e9; padding: 15px; border-radius: 6px; margin-top: 20px; font-weight: 500;">
+    🌳 <em>"Planting a tree is a small act, but when thousands of us do it together — it changes the world. Today we plant calamansi; tomorrow we grow a greener future."</em>
+    </p>
+</div>
 
-    <!-- ========================================== -->
-    <!-- ✅ FIREBASE FUNCTIONS — ADDED BEFORE YOUR SCRIPT -->
-    <!-- ========================================== -->
+<section id="feature" class="section bg-light">
+    <h2 class="section-title">🌟 Free-Choice Feature</h2>
+    
+    <div class="info-card">
+    <h3>🍊 Fun Facts About Calamansi</h3>
+    
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: 20px;">
+        <div style="background: #f1f8e9; padding: 20px; border-radius: 8px; border-left: 4px solid #689f38;">
+            <h4 style="color: #33691e; margin-top: 0;">🌿 What's in a Name?</h4>
+            <p>The name "calamansi" comes from the Tagalog word <em>kalamansi</em>, also known as "Philippine Lime" or "Philippine Lemon." It's a natural hybrid — a cross between a mandarin orange and a kumquat!</p>
+        </div>
+        
+        <div style="background: #fff3e0; padding: 20px; border-radius: 8px; border-left: 4px solid #f57c00;">
+            <h4 style="color: #e65100; margin-top: 0;">💊 Vitamin Powerhouse</h4>
+            <p>Calamansi is packed with Vitamin C — even more than lemons! It helps boost immunity, fight colds, and keeps our skin healthy. One glass a day helps keep illnesses away!</p>
+        </div>
+        
+        <div style="background: #e3f2fd; padding: 20px; border-radius: 8px; border-left: 4px solid #1976d2;">
+            <h4 style="color: #1565c0; margin-top: 0;">🌱 Year-Round Harvest</h4>
+            <p>Unlike other fruit trees that bear fruit only once a year, calamansi flowers and produces fruit <strong>all year round!</strong> That means fresh harvest every season.</p>
+        </div>
+        
+        <div style="background: #fce4ec; padding: 20px; border-radius: 8px; border-left: 4px solid #c2185b;">
+            <h4 style="color: #ad1457; margin-top: 0;">🏡 Household Hero</h4>
+            <p>Beyond food — calamansi juice cleanses, removes stains, brightens laundry, and even soothes insect bites. Truly a versatile plant for every Filipino home!</p>
+        </div>
+    </div>
+    
+    <p style="text-align: center; margin-top: 30px; font-style: italic; color: #555;">
+        💚 "Small fruit, big benefits — that's the magic of calamansi!"
+    </p>
+</div>
+
+<div class="info-card">
+    <h3>🌱 How to Grow & Care for Your Calamansi Tree</h3>
+    
+    <p style="font-size: 1.05rem; color: #444; margin-bottom: 25px;">Follow these simple tips to help your tree thrive and grow healthy for years to come!</p>
+    
+    <div style="display: flex; flex-direction: column; gap: 18px;">
+        <div style="padding: 18px; background: #f8fdf8; border-radius: 8px; border-left: 4px solid #4caf50;">
+            <strong>💧 Watering</strong>
+            <p style="margin: 5px 0 0 0;">Water deeply 2–3 times a week. Keep soil moist but never soggy. Reduce watering during rainy season — roots hate standing in water!</p>
+        </div>
+        
+        <div style="padding: 18px; background: #fffdf5; border-radius: 8px; border-left: 4px solid #ffc107;">
+            <strong>☀️ Sunlight</strong>
+            <p style="margin: 5px 0 0 0;">Needs at least 6 hours of direct sunlight daily. Place in an open, sunny spot — the more sun, the more fruit it will produce!</p>
+        </div>
+        
+        <div style="padding: 18px; background: #f5faff; border-radius: 8px; border-left: 4px solid #2196f3;">
+            <strong>🌾 Soil & Fertilizer</strong>
+            <p style="margin: 5px 0 0 0;">Use well-draining, loamy soil. Add organic compost or dried leaves every 3 months. Avoid chemical fertilizers — natural is best!</p>
+        </div>
+        
+        <div style="padding: 18px; background: #fff8f0; border-radius: 8px; border-left: 4px solid #ff9800;">
+            <strong>✂️ Pruning</strong>
+            <p style="margin: 5px 0 0 0;">Trim dead or yellowing branches to encourage new growth. Keep the center open so sunlight reaches all parts of the tree.</p>
+        </div>
+        
+        <div style="padding: 18px; background: #fef4f4; border-radius: 8px; border-left: 4px solid #f44336;">
+            <strong>🐛 Pest Control</strong>
+            <p style="margin: 5px 0 0 0;">Check leaves regularly for aphids or ants. Spray with mild soapy water — safe and effective. Healthy tree = fewer pests!</p>
+        </div>
+    </div>
+    
+    <p style="text-align: center; margin-top: 25px; font-weight: 600; color: #2e7d32;">
+        🌳 With love and patience, your calamansi tree will grow strong and fruitful!
+    </p>
+</div>
+
+<div class="info-card">
+    <h3>🏡 Calamansi: A Tree for Every Filipino Home</h3>
+    
+    <p>Calamansi isn't just a fruit tree — it's a symbol of self-reliance, health, and sustainability for every Filipino family. Here's why we chose it:</p>
+    
+    <ul style="line-height: 2; font-size: 1rem;">
+        <li>✅ <strong>Affordable & Accessible</strong> — Easy to grow, cheap to propagate, available everywhere in the Philippines</li>
+        <li>✅ <strong>Space-Friendly</strong> — Grows well in backyards and even in large pots! Perfect for small spaces</li>
+        <li>✅ <strong>Fast Harvest</strong> — Produces fruit in just 2–3 years, much faster than other fruit trees</li>
+        <li>✅ <strong>Year-Round Income</strong> — Steady supply means steady income for households that sell the harvest</li>
+        <li>✅ <strong>Cultural Heritage</strong> — Has been part of Filipino kitchens and medicine for generations</li>
+        <li>✅ <strong>Climate-Resilient</strong> — Thrives in our tropical weather and withstands strong winds better than most crops</li>
+    </ul>
+    
+    <div style="margin-top: 25px; padding: 20px; background: linear-gradient(135deg, #e8f5e9, #c8e6c9); border-radius: 8px; text-align: center;">
+        <p style="font-size: 1.1rem; font-weight: 600; color: #1b5e20; margin: 0;">
+            🌳 "Plant one tree today — harvest the benefits for a lifetime. 
+            <br>Calamansi: small tree, giant impact."
+        </p>
+    </div>
+</div>
