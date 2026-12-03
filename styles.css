@@ -318,3 +318,38 @@ p {
 .tree-container {
     margin: 2rem 0;
 }
+
+/* ===== Planting Site Photos with Labels ===== */
+.location-photos {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.photo-item {
+  position: relative;
+  max-width: 450px;
+  width: 100%;
+}
+
+.photo-item img {
+  width: 100%;
+  border-radius: 8px;
+  display: block;
+}
+
+.photo-label-on-image {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgba(0, 0, 0, 0.65);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+}
