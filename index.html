@@ -739,3 +739,86 @@
     </p>
   </div>
 </footer>
+
+<!-- ==============================================
+     📱 MOBILE MENU — COMPLETE CODE
+     Ilagay ito BAGO ang </body> tag sa bawat HTML file
+     ============================================== -->
+
+<!-- 📱 JAVASCRIPT — Para gumana ang hamburger button sa cellphone -->
+<script>
+const menuToggle = document.getElementById('mobile-menu');
+const navLinks = document.getElementById('nav-links');
+
+// ✅ Buksan / Isara ang menu kapag pinindot ang button
+menuToggle.addEventListener('click', function() {
+  navLinks.classList.toggle('active');
+});
+
+// ✅ Awtomatikong magsasara kapag may pinindot na link
+const navItems = navLinks.querySelectorAll('a');
+navItems.forEach(link => {
+  link.addEventListener('click', function() {
+    navLinks.classList.remove('active');
+  });
+});
+</script>
+
+<!-- 🎨 INLINE CSS — Hindi mo na kailangan buksan ang styles.css -->
+<style>
+/* ===== 📱 MOBILE NAVIGATION STYLES ===== */
+.menu-toggle {
+  display: none;
+  font-size: 1.8rem;
+  background: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 5px 15px;
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #2e7d32;
+    flex-direction: column;
+    padding: 0;
+    margin: 0;
+    display: none;
+    list-style: none;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links li {
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 12px 20px;
+    color: white;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+
+  .nav-links a:hover {
+    background-color: #1b5e20;
+  }
+
+  .nav-container {
+    position: relative;
+  }
+}
+</style>
