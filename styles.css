@@ -353,3 +353,60 @@ p {
   font-weight: 600;
   white-space: nowrap;
 }
+
+/* ===== 📱 MOBILE NAVIGATION STYLES ===== */
+.menu-toggle {
+  display: none; /* Nakatago sa computer */
+  font-size: 1.8rem;
+  background: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 5px 15px;
+}
+
+/* Kapag cellphone lang — lalabas ang button */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #2e7d32;
+    flex-direction: column;
+    padding: 0;
+    margin: 0;
+    display: none; /* ✅ Nakatago simula */
+    list-style: none;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  }
+
+  .nav-links.active {
+    display: flex; /* ✅ Lalabas kapag pinindot */
+  }
+
+  .nav-links li {
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 12px 20px;
+    color: white;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+
+  .nav-links a:hover {
+    background-color: #1b5e20;
+  }
+
+  .nav-container {
+    position: relative;
+  }
+}
